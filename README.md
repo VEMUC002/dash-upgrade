@@ -4,7 +4,7 @@ An agent skill for moving a Flutter app or library to a newer stable SDK. The na
 
 The skill files are in [`skills/dash-upgrade`](skills/dash-upgrade/SKILL.md). Open this repo in Cursor, or symlink that directory to `~/.cursor/skills/dash-upgrade`.
 
-License: [MIT](LICENSE).
+License: [MIT](LICENSE). Changes go through a pull request. See [CONTRIBUTING.md](CONTRIBUTING.md). `main` does not accept direct pushes.
 
 ## What has passed
 
