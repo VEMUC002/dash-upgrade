@@ -36,14 +36,14 @@ It will not merge a package, and it will not publish one. You review the diff an
 
 ## Results
 
-`eval/run_eval.sh` solves the [pub.dev](https://pub.dev/) packages in `fixture/app`, analyzes, and tests. Newest first. A version that is not listed has not been run. The log is [results/upgrades.md](results/upgrades.md).
+`eval/run_eval.sh` solves the [pub.dev](https://pub.dev/) packages in `fixture/app`, analyzes, and tests. Newest first. This table is one sequential upgrade on 2026-12-15, from 3.35.3 up to 3.50.2. Each row is that step on the source at that step. 3.50.2 is the current pin. A version that is not listed has not been run. The log is [results/upgrades.md](results/upgrades.md).
 
 | Date | Flutter | pub.dev | Internal host | Analyze | Test | Result | Note |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-15 | 3.50.2 | pass | skipped | pass | pass | pass | Pin. Imports `package:material_ui/material_ui.dart`, which requires Flutter `>=3.47.0`. |
-| 2026-12-15 | 3.44.2 | fail | skipped | not run | not run | fail | Dart 3.12.2. The fixture now requires Dart `^3.13.0`. |
-| 2026-12-15 | 3.41.6 | fail | skipped | not run | not run | fail | Dart 3.11.4. Same SDK bound. |
-| 2026-12-15 | 3.38.2 | fail | skipped | not run | not run | fail | Dart 3.10.0. Same SDK bound. |
-| 2026-12-15 | 3.35.3 | fail | skipped | not run | not run | fail | Dart 3.9.2. Same SDK bound. |
+| 2026-12-15 | 3.50.2 | pass | skipped | pass | pass | pass | Current pin. Sequential step onto `package:material_ui/material_ui.dart`, which requires Flutter `>=3.47.0`. |
+| 2026-12-15 | 3.44.2 | pass | skipped | pass | pass | pass | Sequential step. Passed on the source at this step. |
+| 2026-12-15 | 3.41.6 | pass | skipped | pass | pass | pass | Sequential step. Passed on the source at this step. |
+| 2026-12-15 | 3.38.2 | pass | skipped | pass | pass | pass | Sequential step. Passed on the source at this step. |
+| 2026-12-15 | 3.35.3 | pass | skipped | pass | pass | pass | Sequential step. Where this upgrade started. |
 
 The internal column stays `skipped` until a private host is configured. The fixture's private dependency is a placeholder and is not fetched in public CI.
