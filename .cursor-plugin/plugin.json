@@ -1,0 +1,16 @@
+{
+  "name": "dash-upgrade",
+  "displayName": "Dash Upgrade",
+  "description": "Upgrade a Flutter app or package past a patch release, including minor and major versions. Fixes breaking changes from the official docs and orders package releases so pub get can solve.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Chandra Teja Vemulapalli",
+    "url": "https://github.com/VEMUC002"
+  },
+  "publisher": "VEMUC002",
+  "homepage": "https://github.com/VEMUC002/dash-upgrade",
+  "repository": "https://github.com/VEMUC002/dash-upgrade",
+  "license": "MIT",
+  "keywords": ["flutter", "dash", "upgrade", "fvm", "pub", "semver"],
+  "category": "developer-tools"
+}
